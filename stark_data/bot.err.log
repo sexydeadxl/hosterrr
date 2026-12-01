@@ -1,0 +1,19 @@
+2026-12-01 13:08:05,349 - __main__ - INFO - initializing database at: C:\Users\akmal\Music\railwey-main\stark_data\stark_host.db
+2026-12-01 13:08:05,367 - __main__ - INFO - database initialized successfully.
+2026-12-01 13:08:05,370 - __main__ - INFO - loading data from database...
+2026-12-01 13:08:05,374 - __main__ - INFO - data loaded: 1 users, 0 subscriptions, 1 admins.
+2026-12-01 13:08:05,376 - __main__ - INFO - 🚀 ғʀᴇᴇ ғɪʟᴇ ʜᴏsᴛ ʙᴏᴛ sᴛᴀʀᴛɪɴɢ...
+2026-12-01 13:08:05,394 - __main__ - INFO - [railway] CLI ready at C:\Users\akmal\AppData\Roaming\npm\railway.CMD
+2026-12-01 13:08:05,469 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8080
+ * Running on http://10.170.132.113:8080
+2026-12-01 13:08:05,471 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-12-01 13:08:08,252 - __main__ - INFO - [admin] @thesupgod will be registered as admin automatically when they interact with the bot.
+2026-12-01 13:08:08,252 - __main__ - INFO - resolved admins: @soloxji=5010778910
+2026-12-01 13:08:08,436 - __main__ - INFO - ✅ ᴛᴏᴋᴇɴ ᴠᴀʟɪᴅ: @hosterxoloxbot
+2026-12-01 13:08:08,436 - __main__ - INFO - 📡 sᴛᴀʀᴛɪɴɢ ᴘᴏʟʟɪɴɢ...
+2026-12-01 13:08:08,611 (__init__.py:1195 MainThread) INFO - TeleBot: "Starting your bot with username: [@hosterxoloxbot]"
+2026-12-01 13:08:08,611 - TeleBot - INFO - Starting your bot with username: [@hosterxoloxbot]
+2026-12-01 13:08:08,620 (__init__.py:1218 MainThread) INFO - TeleBot: "Started polling."
+2026-12-01 13:08:08,620 - TeleBot - INFO - Started polling.
